@@ -1,0 +1,14 @@
+.root {
+    padding: var(--section-padding);
+}
+
+.title {
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 2rem;
+    text-decoration: underline;
+}
+
+.divider {
+    height: 5rem;
+}

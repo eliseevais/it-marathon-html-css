@@ -1,0 +1,18 @@
+.root {
+    position: relative;
+    width: 100%;
+    min-height: 3.2rem;
+    padding-left: 4.1rem;
+    overflow-wrap: anywhere;
+
+    &::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 3.2rem;
+        height: 3.2rem;
+        background-color: var(--primary-color);
+        mask: url('../../assets/plus.svg') no-repeat center / contain;
+    }
+}

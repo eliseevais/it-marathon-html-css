@@ -1,0 +1,25 @@
+.root {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: var(--social-size, 6rem);
+    height: var(--social-size, 6rem);
+    color: var(--primary-color);
+    background-color: var(--white);
+    border-radius: 50%;
+
+    & svg {
+        width: var(--social-icon-size, 2.8rem);
+        height: var(--social-icon-size, 2.8rem);
+        fill: currentColor;
+    }
+
+    &:hover {
+        background-color: var(--grey2);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--primary-color);
+        outline-offset: 3px;
+    }
+}

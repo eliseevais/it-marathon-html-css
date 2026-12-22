@@ -1,0 +1,35 @@
+.root {
+    width: 30rem;
+    max-width: 100%;
+    padding: 1.6rem 0.2rem 2rem;
+    background-color: var(--primary-color);
+    border-radius: 1rem;
+}
+
+.title {
+    margin-bottom: 1.7rem;
+    text-align: center;
+    color: var(--white);
+}
+
+.sum {
+    width: 100%;
+    min-height: 7.1rem;
+    margin-bottom: 1.5rem;
+    padding: 1.55rem 0;
+    font-size: 4rem;
+    line-height: 1;
+    text-align: center;
+    color: var(--primary-color);
+    background-color: var(--white);
+
+    &::before {
+        content: '$';
+    }
+}
+
+.list {
+    padding: 1.8rem 3.6rem 1.8rem 3.25rem;
+    line-height: 1.7rem;
+    color: var(--white);
+}
